@@ -13,7 +13,7 @@
     <td width="60%" valign="top">
       <br />
       <ul>
-        <li>🎬 <strong>Favorite Film:</strong> Interstellar 🕰️</li>
+        <li>🎬 <strong>Favorite Film:</strong> The Secret Life of Walter Mitty </li>
         <li>🎾 <strong>Passions:</strong> Tennis & Travelling 🗺️</li>
       </ul>
       <br />
