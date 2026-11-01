@@ -14,7 +14,7 @@
       <br />
       <ul>
         <li>🎬 <strong>Favorite Film:</strong> The Secret Life of Walter Mitty </li>
-        <li>🎾 <strong>Passions:</strong> Tennis & Travelling 🗺️</li>
+        <li>🪂 <strong>Passions:</strong> Skydiving & Travelling 🗺️</li>
       </ul>
       <br />
       <details>
