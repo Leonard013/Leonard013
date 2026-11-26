@@ -4,9 +4,9 @@
 </h1>
 
 <h3 align="center">🚀 High Performance Computing Engineering Student</h3>
-<h4 align="center">@ Politecnico di Milano</h4>
+<h4 align="center">@ from Politecnico di Milano currently at ETH Zurich</h4>
 
-<br />
+<!-- <br />
 
 <table>
   <tr>
@@ -29,4 +29,4 @@
       </div>
     </td>
   </tr>
-</table>
+</table> -->
